@@ -1,0 +1,1 @@
+print("🚀 vibe-translate initialized.")
